@@ -76,7 +76,7 @@
     "indexof": "0.0.1",
     "object-component": "0.0.3",
     "parseuri": "0.0.5",
-    "socket.io-parser": "2.3.1",
+    "socket.io-parser": "3.3.5",
     "to-array": "0.1.4"
   },
   "description": "[![Build Status](https://secure.travis-ci.org/socketio/socket.io-client.svg?branch=master)](http://travis-ci.org/socketio/socket.io-client) [![Dependency Status](https://david-dm.org/socketio/socket.io-client.svg)](https://david-dm.org/socketio/socket.io-",
@@ -102,7 +102,7 @@
     "imports-loader": "^0.6.5",
     "istanbul": "0.4.2",
     "mocha": "2.3.4",
-    "socket.io": "1.7.1",
+    "socket.io": "2.5.0",
     "strip-loader": "0.1.2",
     "text-blob-builder": "0.0.1",
     "uglify-js": "2.6.1",
